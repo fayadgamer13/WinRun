@@ -4,6 +4,8 @@ Run Windows programs and games on your Mac.
 
 WinRun is a native macOS launcher. It includes Wine, so you do not install Wine separately. Drop a Windows program or folder on the window and WinRun starts it.
 
+<img height="128" alt="AppIcon-1024" src="https://github.com/user-attachments/assets/795fde0a-d5d7-4862-8a72-08627b780dff" />
+
 ![Platform: macOS 12+](https://img.shields.io/badge/platform-macOS%2012%2B-blue)
 ![Architecture: universal](https://img.shields.io/badge/architecture-x86__64%20%7C%20arm64-lightgrey)
 ![Wine: 11.23](https://img.shields.io/badge/Wine-11.23-8b1a1a)
@@ -46,7 +48,7 @@ WinRun is a native macOS launcher. It includes Wine, so you do not install Wine 
 
 ## Install
 
-Download the latest release from the **Releases** page, or build it yourself (see [Build from source](#build-from-source)).
+Download the latest release from the **Releases** page, or build it yourself (note: the project folder is out yet).
 
 | File | What it does |
 | --- | --- |
