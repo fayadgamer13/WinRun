@@ -288,3 +288,7 @@ WinRun is not affiliated with WineHQ, CodeWeavers, DXVK, Notepad++, or 7-Zip.
 ## License
 
 WinRun's own code has no license file in this repository yet. Until a `LICENSE` file is added, the code has no open-source license. The bundled third-party components keep their own licenses; see [Third-party software](#third-party-software).
+
+# Linux Support?
+
+WinRun will soon be available for Linux around 2027
