@@ -4,6 +4,9 @@ Run Windows programs and games on your Mac or Linux PC.
 
 WinRun is a launcher for Windows programs and games. It includes Wine, so you do not install Wine separately. On macOS it is a native Swift app. On Linux (Ubuntu x86_64) it is a GTK 3 app. Drop a Windows program or folder on the window and WinRun starts it.
 
+<img height="128" alt="AppIcon-1024" src="https://github.com/user-attachments/assets/c7fd3f71-e282-4e14-9fe2-2a01f48c3735" />
+
+
 ![Platform: macOS 12+](https://img.shields.io/badge/platform-macOS%2012%2B-blue)
 ![Architecture: universal](https://img.shields.io/badge/architecture-x86__64%20%7C%20arm64-lightgrey)
 ![Platform: Ubuntu Linux](https://img.shields.io/badge/platform-Ubuntu%2022.04%2B-orange)
