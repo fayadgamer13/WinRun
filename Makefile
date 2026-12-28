@@ -1,6 +1,6 @@
 .PHONY: build icon test clean distclean build-linux test-linux
 
-VERSION := 1.3.0
+VERSION := 1.4.0.1
 
 build:
 	./scripts/build.sh
